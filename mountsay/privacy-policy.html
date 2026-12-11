@@ -71,7 +71,10 @@
             <tbody>
               <tr>
                 <td>Voice recording and practice sentence</td>
-                <td>Our relay server, then the ETRI Open API for scoring</td>
+                <td>
+                  Only if you allow AI scoring: our relay server, then the ETRI
+                  Open API for scoring
+                </td>
                 <td>
                   Not stored by us; held in memory only while the score is
                   requested
@@ -121,6 +124,12 @@
             Your recording is used only to score your pronunciation, and we do
             not keep it.
           </p>
+          <p>
+            AI scoring is optional. The first time you tap Get score, the app
+            asks for your permission. You can turn scoring on or off anytime in
+            the app's Settings. If scoring is off, your recordings never leave
+            your phone.
+          </p>
           <ul>
             <li>
               <strong>While you practice:</strong> the recording is held in your
@@ -128,7 +137,7 @@
               discarded when you move to another sentence or close the app.
             </li>
             <li>
-              <strong>When you tap Get score:</strong> the app sends the
+              <strong>When scoring is on and you tap Get score:</strong> the app sends the
               recording (up to 20 seconds), the sentence you read, the practice
               language and your install ID to our relay server at api.hummic.com
               over an encrypted connection (HTTPS).
@@ -264,7 +273,9 @@
           </p>
           <h2>Security</h2>
           <p>
-            All traffic between the app and our server uses HTTPS. The ETRI API
+            Traffic between the app and our server is encrypted with HTTPS. Our
+            server then sends the recording to the ETRI API over ETRI's standard
+            HTTP connection, which is not encrypted. The ETRI API
             key is kept on our server and is not in the app. Access to the
             server is restricted to the developer.
           </p>
@@ -297,7 +308,9 @@
               correct, delete or object to the processing of your personal data.
               To make a request, email app.help.service110@gmail.com. Because we
               hold no name or account, we may ask for the approximate time you
-              used the app and your IP address to find the records.
+              used the app and your IP address to find the records. See
+              <a href="delete-data.html">Delete your MountSay data</a> for the
+              steps.
             </li>
             <li>
               For users in the EEA and UK: we process request data to provide

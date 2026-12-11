@@ -7,6 +7,7 @@ Website for Mount Word apps, published with GitHub Pages at https://mount-word.g
 | Home | `index.html` |
 | MountSay | `mountsay/index.html` |
 | MountSay privacy policy | `mountsay/privacy-policy.html` |
+| MountSay data deletion | `mountsay/delete-data.html` |
 | MountDict | `mountdict/index.html` |
 | MountDict privacy policy | `mountdict/privacy-policy.html` |
 
