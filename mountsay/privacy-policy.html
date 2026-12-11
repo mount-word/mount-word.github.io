@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MountSay Privacy Policy</title>
+  <meta name="description" content="How MountSay handles voice recordings, scores and photos.">
+  <link rel="canonical" href="https://mount-word.github.io/mountsay/privacy-policy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MountSay Privacy Policy">
+  <meta property="og:description" content="How MountSay handles voice recordings, scores and photos.">
+  <meta property="og:url" content="https://mount-word.github.io/mountsay/privacy-policy.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Mount <span>Word</span></a>
+      <nav class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../mountsay/" aria-current="page">MountSay</a>
+      <a href="../mountdict/">MountDict</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <article class="policy">
+<h1>MountSay Privacy Policy</h1>
+<h2>About this policy</h2>
+<p>MountSay does not use accounts, ads or analytics, and keeps your voice recordings off our servers. This policy explains what happens to your data when you use the MountSay app for Android.</p>
+<ul>
+<li><strong>App:</strong> MountSay (package name com.mount.mountsay)</li>
+<li><strong>Developer:</strong> Mount Word</li>
+<li><strong>Contact:</strong> [CONTACT EMAIL]</li>
+<li><strong>Effective date:</strong> [EFFECTIVE DATE]</li>
+</ul>
+<p>"We", "us" and "our" mean the developer named above. "You" means anyone who uses the app.</p>
+<h2>Summary</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Where it goes</th>
+<th>How long it is kept</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Voice recording and practice sentence</td>
+<td>Our relay server, then the ETRI Open API for scoring</td>
+<td>Not stored by us; held in memory only while the score is requested</td>
+</tr>
+<tr>
+<td>Random install ID</td>
+<td>Our server, with each score request</td>
+<td>Daily usage counts deleted after 7 days</td>
+</tr>
+<tr>
+<td>IP address</td>
+<td>Our server, for daily limits and web server logs</td>
+<td>Usage counts: 7 days. Web server logs: 14 days</td>
+</tr>
+<tr>
+<td>Score and recognized text</td>
+<td>Returned to your phone only</td>
+<td>On your phone until you uninstall the app or clear its data</td>
+</tr>
+<tr>
+<td>Practice history, your sentences and categories, settings</td>
+<td>Your phone only</td>
+<td>Until you uninstall the app or clear its data</td>
+</tr>
+<tr>
+<td>Photos for scanning text</td>
+<td>Processed on your phone; not uploaded</td>
+<td>Camera photo kept in the app cache until replaced by the next one</td>
+</tr>
+<tr>
+<td>Text recognition usage metrics (no images or text)</td>
+<td>Google, through ML Kit</td>
+<td>Under Google's privacy policy</td>
+</tr>
+</tbody>
+</table>
+<h2>Voice recordings and scoring</h2>
+<p>Your recording is used only to score your pronunciation, and we do not keep it.</p>
+<ul>
+<li><strong>While you practice:</strong> the recording is held in your phone's memory. It is never written to your phone's storage. It is discarded when you move to another sentence or close the app.</li>
+<li><strong>When you tap Get score:</strong> the app sends the recording (up to 20 seconds), the sentence you read, the practice language and your install ID to our relay server at api.hummic.com over an encrypted connection (HTTPS).</li>
+<li><strong>On our server:</strong> the relay checks your daily limit and forwards the recording, sentence and language to the ETRI Open API (Electronics and Telecommunications Research Institute, Korea), which returns a score and the text it recognized. The relay does not save the recording or the sentence, and does not write them to any log.</li>
+<li><strong>At ETRI:</strong> ETRI processes the recording under its own terms: <a rel="noopener" href="https://epretx.etri.re.kr/epretx/">https://epretx.etri.re.kr/epretx/</a>. We do not send ETRI your install ID or IP address.</li>
+</ul>
+<h2>What our server keeps</h2>
+<p>Our server keeps only what it needs to enforce the free daily limit and to run securely.</p>
+<ul>
+<li><strong>Install ID:</strong> a random identifier the app creates the first time it runs. It is not linked to your name, email, phone number, advertising ID or any account. Reinstalling the app or clearing its data creates a new one.</li>
+<li><strong>Daily usage counts:</strong> how many scores each install ID and each IP address used on a given day, plus a total per practice language. We use these only to apply limits (currently 10 scores per install per day). Counts older than 7 days are deleted automatically.</li>
+<li><strong>Web server logs:</strong> our web server records each request's IP address, time, requested address, response status and the app's user agent. These logs never contain recordings or sentences, and are deleted automatically after 14 days.</li>
+<li><strong>Service logs:</strong> for each score request we record the time, the practice language and the remaining count, and for failures the error code ETRI returned. These logs never contain the recording, the sentence, the install ID or the score.</li>
+</ul>
+<p>We do not store scores or the text ETRI recognized on our server.</p>
+<h2>Data stored only on your phone</h2>
+<p>The following stays in the app's private storage on your phone and is never uploaded:</p>
+<ul>
+<li>Your practice history: the sentence, score, recognized text and date of each scored attempt</li>
+<li>Sentences and categories you add</li>
+<li>Your settings (practice language, level, last category) and the install ID</li>
+<li>Updated sentence packs the app downloads from our server (the download sends nothing but a standard web request, recorded in the web server logs described above)</li>
+</ul>
+<p>The app turns off Android cloud backup, so this data is not copied to your Google account. Uninstalling the app or clearing its data in Android Settings deletes all of it.</p>
+<h2>Photos, text scanning and example audio</h2>
+<ul>
+<li><strong>Scanning text from a photo:</strong> when you take or choose a photo to add sentences, the text is read on your phone by Google ML Kit. The photo and the text found in it are not sent to us or to Google. A photo taken with the camera is saved temporarily in the app's cache and replaced the next time you take one. The app uses your phone's own camera app, so it does not request camera permission.</li>
+<li><strong>ML Kit usage metrics:</strong> ML Kit sends Google technical data about how the text recognition feature performs, such as device model, app version, feature events and error codes. It does not include your photos or the recognized text. Google handles this data under the <a rel="noopener" href="https://policies.google.com/privacy">Google Privacy Policy</a>. ML Kit may also download or update its recognition models through Google Play services.</li>
+<li><strong>Example pronunciation:</strong> Hear an example uses the text-to-speech engine installed on your phone. That engine's provider handles any data under its own terms.</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Microphone (RECORD_AUDIO):</strong> to record you reading a sentence. The app records only after you tap the microphone button.</li>
+<li><strong>Internet:</strong> to request scores and download sentence packs.</li>
+<li><strong>Notifications (POST_NOTIFICATIONS):</strong> only if you turn on the daily reminder. The reminder is scheduled and shown on your phone; checking whether you practiced today uses only your on-phone history, and nothing is sent to our server.</li>
+</ul>
+<h2>Sharing and selling</h2>
+<p>We share data only with ETRI, and only the recording, sentence and language needed to score it. We do not sell personal data, show ads, use advertising IDs or include third-party analytics.</p>
+<h2>Security</h2>
+<p>All traffic between the app and our server uses HTTPS. The ETRI API key is kept on our server and is not in the app. Access to the server is restricted to the developer.</p>
+<h2>Children</h2>
+<p>MountSay is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child has used the app, contact us and we will help remove any data we can identify.</p>
+<h2>International transfers</h2>
+<p>Our server is located in [SERVER COUNTRY OR REGION], and ETRI is in the Republic of Korea. If you use MountSay from another country, your recording and request data are processed there.</p>
+<h2>Your choices and rights</h2>
+<ul>
+<li>You can delete everything stored on your phone by uninstalling the app or clearing its data.</li>
+<li>Data on our server is not linked to your identity and is deleted automatically within 7 days (usage counts) or 14 days (web server logs).</li>
+<li>Depending on where you live, you may have rights to access, correct, delete or object to the processing of your personal data. To make a request, email [CONTACT EMAIL]. Because we hold no name or account, we may ask for the approximate time you used the app and your IP address to find the records.</li>
+<li>For users in the EEA and UK: we process request data to provide the scoring you ask for (performance of a contract) and usage counts and logs to prevent abuse and keep the service running (legitimate interests).</li>
+</ul>
+<h2>Changes to this policy</h2>
+<p>We will post any changes on this page and update the effective date. Significant changes will also be noted in the app's release notes.</p>
+<h2>Contact</h2>
+<p>Mount Word, [CONTACT EMAIL]</p>
+        <p><a class="back-link" href="./">&larr; Back to MountSay</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 Mount Word</span>
+      <span>Contact: <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a></span>
+    </div>
+  </footer>
+</body>
+</html>
