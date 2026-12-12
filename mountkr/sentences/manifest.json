@@ -1,0 +1,13 @@
+{
+ "version": 202612120534,
+ "packs": {
+  "en": {
+   "file": "sentences_en.bin",
+   "count": 72
+  },
+  "ko": {
+   "file": "sentences_ko.bin",
+   "count": 72
+  }
+ }
+}
